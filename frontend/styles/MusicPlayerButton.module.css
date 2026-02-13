@@ -1,0 +1,52 @@
+.player {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 25;
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(140deg, #f43684, #ff7676);
+  padding: 0.7rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  box-shadow: 0 16px 30px rgba(183, 41, 102, 0.35);
+}
+
+.equalizer {
+  display: inline-flex;
+  gap: 3px;
+  height: 16px;
+  align-items: flex-end;
+}
+
+.equalizer i {
+  width: 3px;
+  border-radius: 999px;
+  background: #fff;
+  height: 5px;
+}
+
+.on i {
+  animation: beat 0.8s infinite alternate;
+}
+
+.on i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.on i:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes beat {
+  from {
+    height: 4px;
+  }
+
+  to {
+    height: 14px;
+  }
+}

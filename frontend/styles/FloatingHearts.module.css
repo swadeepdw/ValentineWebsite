@@ -1,0 +1,60 @@
+.layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart,
+.fallHeart {
+  position: absolute;
+  color: rgba(255, 67, 146, 0.42);
+  font-size: clamp(0.85rem, 1.7vw, 1.7rem);
+  text-shadow: 0 0 12px rgba(255, 132, 186, 0.45);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.heart {
+  bottom: -12%;
+  animation-name: floatUp;
+}
+
+.fallHeart {
+  top: -12%;
+  opacity: 0;
+  animation-name: floatDown;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(0.8) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.9;
+  }
+
+  to {
+    transform: translateY(-112vh) scale(1.35) rotate(18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes floatDown {
+  from {
+    transform: translateY(0) scale(0.9) rotate(0deg);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.8;
+  }
+
+  to {
+    transform: translateY(112vh) scale(1.25) rotate(-20deg);
+    opacity: 0;
+  }
+}

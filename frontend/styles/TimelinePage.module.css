@@ -1,0 +1,40 @@
+.page {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  padding: 2.8rem 1rem 2rem;
+  background: linear-gradient(170deg, #fff5f9, #ffe7f1 40%, #ffd5e8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.page h1 {
+  font-family: var(--font-heading), cursive;
+  margin: 0;
+  font-size: clamp(2.3rem, 5.8vw, 4.4rem);
+}
+
+.timeline {
+  position: relative;
+  width: min(1050px, 100%);
+  padding: 0.5rem 0;
+}
+
+.line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: linear-gradient(#ffadd2, #ff4a95);
+}
+
+@media (max-width: 768px) {
+  .line {
+    display: none;
+  }
+}

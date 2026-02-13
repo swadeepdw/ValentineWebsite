@@ -1,0 +1,61 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 4, 9, 0);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease, background 0.4s ease;
+  z-index: 30;
+}
+
+.open {
+  opacity: 1;
+  background: rgba(10, 4, 9, 0.6);
+}
+
+.doorFrame {
+  width: min(640px, 84vw);
+  height: min(440px, 64vh);
+  display: flex;
+  perspective: 1200px;
+}
+
+.leftDoor,
+.rightDoor {
+  flex: 1;
+  background: linear-gradient(180deg, #ffd6e7, #ff85bc);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 0 35px rgba(255, 255, 255, 0.3);
+}
+
+.leftDoor {
+  transform-origin: left center;
+}
+
+.rightDoor {
+  transform-origin: right center;
+}
+
+.open .leftDoor {
+  animation: openLeft 1.7s forwards ease-in-out;
+}
+
+.open .rightDoor {
+  animation: openRight 1.7s forwards ease-in-out;
+}
+
+@keyframes openLeft {
+  to {
+    transform: rotateY(-100deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes openRight {
+  to {
+    transform: rotateY(100deg);
+    opacity: 0.2;
+  }
+}

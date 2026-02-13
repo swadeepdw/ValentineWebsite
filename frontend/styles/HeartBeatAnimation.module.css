@@ -1,0 +1,35 @@
+.wrap {
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+}
+
+.reveal {
+  text-align: center;
+}
+
+.reveal p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.heart {
+  font-size: clamp(3rem, 10vw, 5.4rem);
+  color: #ff2f74;
+  animation: heartbeat 1s infinite;
+  text-shadow: 0 0 24px rgba(255, 47, 116, 0.55);
+}
+
+@keyframes heartbeat {
+  0%,
+  40%,
+  80%,
+  100% {
+    transform: scale(1);
+  }
+
+  20%,
+  60% {
+    transform: scale(1.25);
+  }
+}

@@ -1,0 +1,46 @@
+.cardWrap {
+  width: 100%;
+  display: flex;
+  margin: 1.2rem 0;
+}
+
+.left {
+  justify-content: flex-start;
+}
+
+.right {
+  justify-content: flex-end;
+}
+
+.card {
+  width: min(450px, 90vw);
+  border-radius: 18px;
+  padding: 1.2rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.card p {
+  margin: 0.45rem 0 0;
+  line-height: 1.55;
+}
+
+.date {
+  color: #8d3a63;
+  font-size: 0.9rem;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 18px 40px rgba(192, 45, 116, 0.3);
+}
+
+@media (max-width: 768px) {
+  .left,
+  .right {
+    justify-content: center;
+  }
+}

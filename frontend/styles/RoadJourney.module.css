@@ -1,0 +1,191 @@
+.roadWrap {
+  position: relative;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.roadShell {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  bottom: 0;
+  width: 64px;
+}
+
+.roadLine {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffd0e7, #ff9ec9 35%, #ff74b0 80%);
+  box-shadow: 0 0 28px rgba(255, 118, 176, 0.45);
+}
+
+.roadEdgeLeft,
+.roadEdgeRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background: linear-gradient(180deg, #fff2f8, #ffd9ea);
+}
+
+.roadEdgeLeft {
+  left: -6px;
+  border-radius: 8px 0 0 8px;
+}
+
+.roadEdgeRight {
+  right: -6px;
+  border-radius: 0 8px 8px 0;
+}
+
+.roadDashes {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: repeating-linear-gradient(180deg, #ffffff 0 22px, transparent 22px 45px);
+  opacity: 0.82;
+}
+
+.roadItem {
+  position: relative;
+  width: 50%;
+  padding: 1rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  left: 50%;
+}
+
+.cardShell {
+  display: flex;
+  justify-content: center;
+}
+
+.memoryCard {
+  width: min(360px, 88vw);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+.memoryCard img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  animation: photoFloat 3.8s ease-in-out infinite;
+}
+
+.decor,
+.sparkle {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.decor {
+  right: -0.5rem;
+  font-size: clamp(1.5rem, 2vw, 2rem);
+}
+
+.right .decor {
+  left: -0.5rem;
+  right: auto;
+}
+
+.sparkle {
+  right: -1.15rem;
+  font-size: 1.1rem;
+}
+
+.right .sparkle {
+  left: -1.15rem;
+  right: auto;
+}
+
+.error {
+  text-align: center;
+  color: #9b0f50;
+  font-weight: 600;
+}
+
+.gallery {
+  margin-top: 2.5rem;
+}
+
+.gallery h3 {
+  text-align: center;
+  font-family: var(--font-heading), cursive;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.galleryGrid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+}
+
+.galleryItem {
+  border-radius: 12px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.galleryItem img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes photoFloat {
+  0%,
+  100% {
+    transform: scale(1.02) translateY(0);
+  }
+
+  50% {
+    transform: scale(1.05) translateY(-4px);
+  }
+}
+
+@media (max-width: 900px) {
+  .roadShell {
+    width: 52px;
+  }
+
+  .roadItem {
+    width: 100%;
+    left: 0;
+    padding: 1rem 0;
+  }
+
+  .decor,
+  .sparkle,
+  .right .decor,
+  .right .sparkle {
+    display: none;
+  }
+}

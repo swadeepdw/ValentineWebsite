@@ -1,0 +1,39 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 12, 20, 0.74);
+  display: grid;
+  place-items: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.modal {
+  max-width: 780px;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff4f8;
+  position: relative;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.close {
+  position: absolute;
+  right: 0.7rem;
+  top: 0.7rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(39, 10, 28, 0.7);
+  color: #fff;
+  cursor: pointer;
+}

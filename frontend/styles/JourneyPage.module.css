@@ -1,0 +1,69 @@
+.page {
+  min-height: 100vh;
+  padding: 4.5rem 1rem 2rem;
+  background: linear-gradient(180deg, #fef8fb, #ffe7f2 34%, #ffd6ea 70%, #ffd2e8);
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before,
+.page::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.65) 0 2px, transparent 2px),
+    radial-gradient(circle, rgba(255, 174, 210, 0.4) 0 1.4px, transparent 1.4px);
+  background-size: 130px 130px, 170px 170px;
+  animation: sparkleMove 24s linear infinite;
+}
+
+.page::after {
+  opacity: 0.6;
+  animation-direction: reverse;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--font-heading), cursive;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.hero p {
+  margin: 0.55rem auto 0;
+  width: min(650px, 90%);
+}
+
+.endMessage {
+  position: relative;
+  z-index: 1;
+  margin: 2.6rem auto 1rem;
+  width: min(760px, 96%);
+  border-radius: 20px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.endMessage h2 {
+  margin-top: 0;
+  font-family: var(--font-heading), cursive;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+}
+
+@keyframes sparkleMove {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-140px);
+  }
+}

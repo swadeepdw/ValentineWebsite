@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9f4"/>
+      <stop offset="100%" stop-color="#ffcde3"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg3)"/>
+  <text x="450" y="250" text-anchor="middle" font-size="108">💕</text>
+  <text x="450" y="330" text-anchor="middle" font-size="56" fill="#a91961">Our Little World</text>
+  <text x="450" y="420" text-anchor="middle" font-size="40">🌸🫶🌸</text>
+</svg>
